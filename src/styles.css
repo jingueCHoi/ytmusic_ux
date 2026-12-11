@@ -28,7 +28,7 @@ html {
 
 body {
   margin: 0;
-  min-width: 355px;
+  min-width: 0;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
@@ -77,7 +77,7 @@ a {
 .app {
   position: relative;
   width: 100%;
-  min-width: 355px;
+  min-width: 0;
   max-width: 540px;
   margin: 0 auto;
   background: var(--bg);
@@ -423,7 +423,7 @@ a {
   left: 50%;
   bottom: 0;
   z-index: 10;
-  width: clamp(355px, 100%, 540px);
+  width: min(100%, 540px);
   height: var(--dock-h);
   transform: translateX(-50%);
   background: var(--dock-bg);
@@ -514,7 +514,7 @@ a {
   left: 50%;
   bottom: calc(15px + var(--safe-bottom));
   z-index: 30;
-  width: clamp(339px, calc(100% - 16px), 524px);
+  width: min(calc(100% - 16px), 524px);
   height: min(660px, calc(100dvh - 40px));
   transform: translateX(-50%);
   overflow-y: auto;
@@ -896,7 +896,7 @@ a {
   z-index: 15;
   display: flex;
   justify-content: flex-end;
-  width: clamp(355px, 100%, 540px);
+  width: min(100%, 540px);
   padding-right: 23.67px;
   transform: translateX(-50%);
   pointer-events: none;
@@ -1911,7 +1911,7 @@ a {
 .pp-app {
   position: relative;
   width: 100%;
-  min-width: 355px;
+  min-width: 0;
   max-width: 540px;
   margin: 0 auto;
   padding-bottom: calc(var(--dock-h) + 27.67px);
@@ -2268,7 +2268,7 @@ a {
   z-index: 15;
   display: flex;
   justify-content: flex-end;
-  width: clamp(355px, 100%, 540px);
+  width: min(100%, 540px);
   padding-right: 16px;
   transform: translateX(-50%);
   pointer-events: none;
@@ -2288,7 +2288,7 @@ a {
   left: 50%;
   bottom: 0;
   z-index: 10;
-  width: clamp(355px, 100%, 540px);
+  width: min(100%, 540px);
   height: var(--dock-h);
   transform: translateX(-50%);
   background: var(--dock-bg);
@@ -2866,4 +2866,12 @@ body {
 input {
   -webkit-user-select: text;
   user-select: text;
+}
+
+/* 좌우로 밀리지 않게: 화면 폭을 넘는 부분은 잘라 내고 가로 스크롤을 막음 (가로 목록은 각자 안에서만 스크롤) */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
 }
