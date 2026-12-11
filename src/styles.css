@@ -2850,11 +2850,12 @@ html {
   -webkit-tap-highlight-color: transparent;
 }
 
+html,
 a,
 button,
 input,
 label {
-  touch-action: manipulation;
+  touch-action: pan-x pan-y; /* 밀어서 스크롤만 허용하고 확대·축소는 막음 */
 }
 
 body {
