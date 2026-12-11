@@ -17,6 +17,7 @@
 - `src/popsong-pli.css`를 `src/styles.css` 끝으로 합치고 삭제. 다른 페이지와 클래스 이름이 겹쳐서 `popsong-pli.html`의 클래스에 `pp-` 접두어를 붙임
 - 재생목록 편집 모드 추가: `src/playlist-edit.js`, `src/assets/check-box-*.svg`. `kpop-pli.html`·`popsong-pli.html`의 편집 버튼으로 체크박스·선택 곡 삭제 (보류 사항은 `on-hold.md`)
 - 재생목록 곡 순서 바꾸기(= 핸들 끌기, 0.5초 이동, 순서는 `localStorage` 저장): `src/playlist-edit.js`. Figma 기준은 hmzYTbH3dITFVe0GiR3BuT 파일 149:3941
+- 모바일 앱처럼 설치(PWA): `src/manifest.webmanifest`, `src/sw.js`(네트워크 우선), `src/pwa.js`, `src/assets/pwa/` 아이콘. 노치·홈 바 여백(`--safe-top`, `--safe-bottom`). GitHub Pages 주소: https://jinguechoi.github.io/ytmusic_ux/src/index.html
 - 재생목록 상세 추천(무작위 7곡)·관련 재생목록(무작위 3개): `src/playlist-songs.js`(후보 데이터), `src/playlist-edit.js`. kpop-pli.html에도 추가. 추가·삭제·순서는 localStorage에 저장
 - `src/edm-pli.html` 추가(곡 없음 `0분 0초`). 보관함 EDM 카드는 곡 수에 따라 대표 썸네일이 바뀜(1곡 한 장 / 2~3곡 kpop 모양 / 4곡 이상 pop song 모양): `src/library-pl.js`, `src/playlist-songs.js`의 `PL_THUMBS_FOR`
 

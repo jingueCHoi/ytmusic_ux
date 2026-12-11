@@ -9,7 +9,9 @@
   --avatar: #92766b;
   --dock-bg: #1e1e1e;
   --gutter: 16px;
-  --dock-h: 131px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --dock-h: max(131px, calc(122px + var(--safe-bottom)));
   --font: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
@@ -96,7 +98,7 @@ a {
 
 .home {
   position: relative;
-  padding-top: 42px;
+  padding-top: max(42px, calc(var(--safe-top) + 6px));
   padding-bottom: calc(var(--dock-h) + 7.5px);
 }
 
@@ -510,7 +512,7 @@ a {
 .sheet {
   position: fixed;
   left: 50%;
-  bottom: 15px;
+  bottom: calc(15px + var(--safe-bottom));
   z-index: 30;
   width: clamp(339px, calc(100% - 16px), 524px);
   height: min(660px, calc(100dvh - 40px));
@@ -691,8 +693,9 @@ a {
 .lib-header {
   display: flex;
   align-items: flex-start;
-  height: 80px;
-  padding: 38.33px 16px 0;
+  --lib-top: max(38.33px, calc(var(--safe-top) + 4px));
+  height: calc(var(--lib-top) + 41.67px);
+  padding: var(--lib-top) 16px 0;
 }
 
 .lib-title {
@@ -941,7 +944,7 @@ a {
 
 .pd-top {
   position: relative;
-  padding-top: 44.33px;
+  padding-top: max(44.33px, calc(var(--safe-top) + 6px));
 }
 
 .pd-toolbar {
@@ -1175,7 +1178,7 @@ a {
 
 /* 검색 (search.html) */
 .s-page {
-  padding-top: 36px;
+  padding-top: max(36px, calc(var(--safe-top) + 6px));
   padding-bottom: calc(var(--dock-h) + 36px);
 }
 
@@ -1932,7 +1935,7 @@ a {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  padding: 46.53px 16px 0;
+  padding: max(46.53px, calc(var(--safe-top) + 6px)) 16px 0;
 }
 
 .pp-back { margin-left: 0.53px; }
@@ -2839,4 +2842,28 @@ html.sheet-open body {
   .sheet.is-open {
     transition: none;
   }
+}
+
+/* 앱처럼 쓰기: 당겨서 새로고침·끝에서 튕김 방지, 터치 하이라이트 제거, 글자 선택 막기 */
+html {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a,
+button,
+input,
+label {
+  touch-action: manipulation;
+}
+
+body {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+input {
+  -webkit-user-select: text;
+  user-select: text;
 }
