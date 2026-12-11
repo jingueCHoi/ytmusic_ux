@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Music - EDM</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app pd" data-pl-root data-pl-style="ps">
+    <div class="pd-bg" aria-hidden="true"></div>
+
+    <header class="pd-top">
+      <div class="pd-toolbar">
+        <a class="icon-btn" href="library.html" aria-label="뒤로" data-pl-back><img src="assets/toolbar-back.svg" alt=""></a>
+        <button class="icon-btn" type="button" aria-label="샘플"><img src="assets/toolbar-samples.svg" alt=""></button>
+      </div>
+
+      <div class="pd-collage">
+        <div class="pd-collage-art is-empty" data-pl-collage-art><img class="pd-collage-icon" src="assets/playlist-default.svg" alt=""></div>
+        <button class="icon-btn pd-edit-cover" type="button" aria-label="커버 편집"><img src="assets/edit-cover.svg" alt=""></button>
+      </div>
+
+      <h1 class="pd-title">EDM</h1>
+      <div class="pd-owner">
+        <span class="pd-owner-avatar" aria-hidden="true"><img src="assets/avatar-surface.svg" alt=""><span>S</span></span>
+        <span class="pd-owner-name">Sketer</span>
+      </div>
+      <p class="pd-meta" data-pl-meta><span data-pl-dur>0분 0초</span> • <span data-pl-ago data-pl-ago-seed="0">방금 전</span> • 비공개</p>
+
+      <div class="pd-actions">
+        <button class="icon-btn" type="button" aria-label="다운로드"><img src="assets/action-download.svg" alt="" width="48" height="48"></button>
+        <button class="icon-btn" type="button" aria-label="재생목록 편집"><img src="assets/action-edit.svg" alt="" width="48" height="48"></button>
+        <button class="icon-btn" type="button" aria-label="재생"><img src="assets/action-play.svg" alt="" width="56" height="56"></button>
+        <button class="icon-btn" type="button" aria-label="공유"><img src="assets/action-share.svg" alt="" width="48" height="48"></button>
+        <button class="icon-btn" type="button" aria-label="더보기"><img src="assets/action-more.svg" alt="" width="48" height="48"></button>
+      </div>
+    </header>
+
+    <main class="pd-list">
+      <div class="pd-edit-row"><button class="pd-edit" type="button" data-pl-edit>편집</button></div>
+      <ul class="pd-songs" data-pl-list></ul>
+      <p class="pd-count" data-pl-count>트랙 0개 • 0분 0초</p>
+
+      <section class="pp-recommend">
+        <h2 class="pp-rec-title">추천</h2>
+        <ul class="pp-songs" data-pl-rec-list></ul>
+        <button class="pp-refresh" type="button" data-pl-refresh>새로고침</button>
+      </section>
+
+      <section class="pp-related">
+        <h2 class="pp-rel-head">관련 재생목록</h2>
+        <ul class="pp-rel-list" data-pl-rel-list></ul>
+      </section>
+    </main>
+
+    <footer class="dock">
+      <div class="mini-player">
+        <span class="mini-art" aria-hidden="true"></span>
+        <p class="mini-title">재생 중인 콘텐츠 없음</p>
+        <button class="icon-btn cast" type="button" aria-label="전송"><img src="assets/cast.svg" alt=""></button>
+        <button class="icon-btn mini-play" type="button" aria-label="재생"><img src="assets/play.svg" alt=""></button>
+      </div>
+      <nav class="s-tabs" aria-label="하단 탐색">
+        <a class="s-tab" href="index.html"><img src="assets/nav-home.svg" alt=""><span>홈</span></a>
+        <a class="s-tab" href="#samples"><img src="assets/nav-samples.svg" alt=""><span>샘플</span></a>
+        <a class="s-tab" href="search.html"><img src="assets/nav-search.svg" alt=""><span>검색</span></a>
+        <a class="s-tab" href="library.html" aria-current="page"><img src="assets/nav-library-fill.svg" alt=""><span>보관함</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script src="playlist-songs.js"></script>
+  <script src="playlist-edit.js"></script>
+  <script src="song-menu.js"></script>
+</body>
+</html>

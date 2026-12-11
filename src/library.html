@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Music - 보관함</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app lib">
+    <header class="lib-header">
+      <h1 class="lib-title">보관함</h1>
+      <button class="icon-btn lib-history" type="button" aria-label="최근 재생"><img src="assets/history.svg" alt=""></button>
+      <button class="icon-btn lib-search" type="button" aria-label="검색"><img src="assets/tab-search.svg" alt=""></button>
+      <button class="avatar lib-avatar" type="button" aria-label="내 프로필">S</button>
+    </header>
+
+    <div class="lib-filter">
+      <div class="lib-chips" role="list">
+        <button class="lib-chip" style="--w:99.33px" type="button" role="listitem">오프라인 저장</button>
+        <button class="lib-chip" style="--w:72px" type="button" role="listitem">재생목록</button>
+        <button class="lib-chip" style="--w:48px" type="button" role="listitem">노래</button>
+        <button class="lib-chip" style="--w:48px" type="button" role="listitem">앨범</button>
+        <button class="lib-chip" style="--w:72px" type="button" role="listitem">아티스트</button>
+      </div>
+    </div>
+
+    <div class="lib-sort">
+      <button class="sort-btn" type="button">
+        <span>최근 활동</span>
+        <img src="assets/chevron-down.svg" alt="">
+      </button>
+      <button class="view-btn" type="button" aria-label="목록 보기">
+        <img src="assets/list-view.svg" alt="">
+      </button>
+    </div>
+
+    <main>
+      <ul class="pl-grid">
+        <li class="pl">
+          <a class="pl-link" href="popsong-pli.html">
+            <span class="pl-art pl-art-collage" data-lib-collage="popsong-pli.html"><span class="pl-tile t1" style="--w:329.37%;--h:805.12%;--l:-164.96%;--t:-76.3%"><img src="assets/pop-art-sting.png" alt=""></span><span class="pl-tile t2" style="--w:765.96%;--h:1872.34%;--l:-35.11%;--t:-552.13%"><img src="assets/pop-art-songs-a.png" alt=""></span><span class="pl-tile t3" style="--w:765.96%;--h:1872.34%;--l:-35.11%;--t:-688.3%"><img src="assets/pop-art-songs-a.png" alt=""></span><span class="pl-tile t4" style="--w:639.43%;--h:1563.06%;--l:-28.42%;--t:-341.56%"><img src="assets/pop-art-songs-b.png" alt=""></span></span>
+            <span class="pl-title">pop song</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count" data-lib-count="popsong-pli.html">6개</span>
+          </a>
+        </li>
+        <li class="pl">
+          <a class="pl-link" href="kpop-pli.html">
+            <span class="pl-art" data-lib-collage="kpop-pli.html" style="--w:231.76%;--h:566.52%;--l:-10.52%;--t:-114.59%"><img src="assets/playlist-sheet.png" alt=""></span>
+            <span class="pl-title">kpop</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count" data-lib-count="kpop-pli.html">2개</span>
+          </a>
+        </li>
+        <li class="pl">
+          <a class="pl-link" href="#playlist">
+            <span class="pl-art" style="--w:231.76%;--h:566.52%;--l:-121.24%;--t:-114.59%"><img src="assets/playlist-sheet.png" alt=""></span>
+            <span class="pl-title">classic</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count">1개</span>
+          </a>
+        </li>
+        <li class="pl">
+          <a class="pl-link" href="#playlist">
+            <span class="pl-art" style="--w:231.76%;--h:566.52%;--l:-10.52%;--t:-267.17%"><img src="assets/playlist-sheet.png" alt=""></span>
+            <span class="pl-title">jazz</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count">1개</span>
+          </a>
+        </li>
+        <li class="pl">
+          <a class="pl-link" href="jpop-pli.html">
+            <span class="pl-art" data-lib-collage="jpop-pli.html" style="--w:231.76%;--h:566.52%;--l:-121.24%;--t:-267.17%"><img src="assets/playlist-sheet.png" alt=""></span>
+            <span class="pl-title">jpop</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count" data-lib-count="jpop-pli.html">1개</span>
+          </a>
+        </li>
+        <li class="pl">
+          <a class="pl-link" href="edm-pli.html">
+            <span class="pl-art pl-art-empty" data-lib-collage="edm-pli.html"><img src="assets/playlist-default.svg" alt=""></span>
+            <span class="pl-title">EDM</span>
+            <span class="pl-sub">재생목록 · Sketer · 트랙</span>
+            <span class="pl-count" data-lib-count="edm-pli.html">0개</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <div class="fab-wrap">
+      <button class="fab" type="button">
+        <img src="assets/plus.svg" alt="">
+        <span>새로 만들기</span>
+      </button>
+    </div>
+
+    <footer class="dock">
+      <div class="mini-player">
+        <span class="mini-art" aria-hidden="true"></span>
+        <p class="mini-title">재생 중인 콘텐츠 없음</p>
+        <button class="icon-btn cast" type="button" aria-label="전송"><img src="assets/cast.svg" alt=""></button>
+        <button class="icon-btn mini-play" type="button" aria-label="재생"><img src="assets/play.svg" alt=""></button>
+      </div>
+      <nav class="s-tabs" aria-label="하단 탐색">
+        <a class="s-tab" href="index.html"><img src="assets/nav-home.svg" alt=""><span>홈</span></a>
+        <a class="s-tab" href="#samples"><img src="assets/nav-samples.svg" alt=""><span>샘플</span></a>
+        <a class="s-tab" href="search.html"><img src="assets/nav-search.svg" alt=""><span>검색</span></a>
+        <a class="s-tab" href="library.html" aria-current="page"><img src="assets/nav-library-fill.svg" alt=""><span>보관함</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script src="playlist-songs.js"></script>
+  <script src="library-pl.js"></script>
+</body>
+</html>

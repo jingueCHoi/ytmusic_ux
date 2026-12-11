@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="More playlist options" clip-path="url(#clip0_0_54)">
+<circle id="Button surface" cx="24" cy="24" r="24" fill="#191919"/>
+<g id="Action icon">
+<circle id="Menu dot" cx="24.0667" cy="29.8333" r="1.66667" fill="#F1F1F1"/>
+<circle id="Menu dot_2" cx="24.0667" cy="24" r="1.66667" fill="#F1F1F1"/>
+<circle id="Menu dot_3" cx="24.0667" cy="18.1666" r="1.66667" fill="#F1F1F1"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_54">
+<rect width="48" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>

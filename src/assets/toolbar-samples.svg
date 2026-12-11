@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="26" viewBox="320 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_0_28)">
+<path d="M329.71 6.77334L343.333 14.5L329.71 22.2267V19.9087L339.7 14.5L329.71 9.09134V6.77334Z" fill="#F1F1F1"/>
+<mask id="stroke0_0_28" fill="white">
+<path d="M336.217 14.5L323 6.77334V22.2267L336.217 14.5Z"/>
+</mask>
+<path d="M323 6.77334L336.217 14.5L323 22.2267V6.77334Z" stroke-width="3.05" stroke-linecap="round" stroke="#F1F1F1" mask="url(#stroke0_0_28)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_28">
+<rect width="20.3333" height="20.3333" fill="white" transform="translate(323 4.33334)"/>
+</clipPath>
+</defs>
+</svg>

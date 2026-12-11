@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Music - 검색 결과</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app s-page">
+    <header class="s-bar">
+      <form class="s-input r-input" action="search-result.html">
+        <a class="icon-btn s-back" href="search.html" aria-label="뒤로"><img src="assets/s-arrow-left.svg" alt=""></a>
+        <input type="search" name="q" value="ed sheeran" placeholder="검색어 입력" maxlength="100" aria-label="검색어 입력" autocomplete="off">
+        <button class="icon-btn s-mic" type="button" aria-label="음성 검색"><img src="assets/s-mic.svg" alt=""></button>
+      </form>
+      <button class="s-sound" type="button" aria-label="소리로 검색">
+        <img class="s-sound-bg" src="assets/s-sound-surface.svg" alt="">
+        <img class="s-sound-icon" src="assets/s-audio-lines.svg" alt="">
+      </button>
+    </header>
+
+    <div class="r-chips" role="list">
+        <button class="r-chip" style="--w:68px" type="button" role="listitem">아티스트</button>
+        <button class="r-chip" style="--w:44px" type="button" role="listitem">노래</button>
+        <button class="r-chip" style="--w:68px" type="button" role="listitem">에피소드</button>
+        <button class="r-chip" style="--w:56px" type="button" role="listitem">동영상</button>
+        <button class="r-chip" style="--w:44px" type="button" role="listitem">앨범</button>
+        <button class="r-chip" style="--w:72px" type="button" role="listitem">커뮤니티</button>
+    </div>
+
+    <main id="results"></main>
+
+    <footer class="dock s-dock">
+      <div class="s-mini">
+        <span class="s-mini-art" aria-hidden="true"></span>
+        <p class="s-mini-title">재생 중인 콘텐츠 없음</p>
+        <button class="icon-btn s-cast" type="button" aria-label="전송"><img src="assets/s-cast.svg" alt=""></button>
+        <button class="icon-btn s-play" type="button" aria-label="재생"><img src="assets/s-play.svg" alt=""></button>
+      </div>
+      <nav class="s-tabs" aria-label="하단 탐색">
+        <a class="s-tab" href="index.html"><img src="assets/nav-home.svg" alt=""><span>홈</span></a>
+        <a class="s-tab" href="#samples"><img src="assets/nav-samples.svg" alt=""><span>샘플</span></a>
+        <a class="s-tab" href="search.html" aria-current="page"><img src="assets/nav-search-fill.svg" alt=""><span>검색</span></a>
+        <a class="s-tab" href="library.html"><img src="assets/nav-library.svg" alt=""><span>보관함</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script src="search-result.js"></script>
+  <script src="song-menu.js"></script>
+</body>
+</html>

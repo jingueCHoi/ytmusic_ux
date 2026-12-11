@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Play playlist" clip-path="url(#clip0_0_40)">
+<circle id="Button surface" cx="28" cy="28" r="28" fill="#F1F1F1"/>
+<path id="Action icon" d="M21 19.809C21 19.4373 21.3912 19.1956 21.7236 19.3618L38.1056 27.5528C38.4741 27.737 38.4741 28.2629 38.1056 28.4472L21.7236 36.6382C21.3912 36.8044 21 36.5627 21 36.191V19.809Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_0_40">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

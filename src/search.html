@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Music - 검색</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app s-page">
+    <header class="s-bar">
+      <form class="s-input" action="search-result.html">
+        <a class="icon-btn s-back" href="index.html" aria-label="뒤로"><img src="assets/s-arrow-left.svg" alt=""></a>
+        <input type="search" name="q" placeholder="검색어 입력" maxlength="100" aria-label="검색어 입력" autocomplete="off">
+        <button class="icon-btn s-mic" type="button" aria-label="음성 검색"><img src="assets/s-mic.svg" alt=""></button>
+        <button class="icon-btn s-submit" type="submit" aria-label="검색"><img src="assets/nav-search.svg" alt=""></button>
+      </form>
+      <button class="s-sound" type="button" aria-label="소리로 검색">
+        <img class="s-sound-bg" src="assets/s-sound-surface.svg" alt="">
+        <img class="s-sound-icon" src="assets/s-audio-lines.svg" alt="">
+      </button>
+    </header>
+
+    <main>
+      <h1 class="s-label">최근 검색어</h1>
+      <ul class="s-albums">
+        <li class="s-album">
+          <a href="#album">
+            <span class="s-cover" style="--x:16px;--y:151px"><img src="assets/search-source.png" alt=""></span>
+            <span class="s-album-name">Shape of Y...</span>
+          </a>
+        </li>
+        <li class="s-album">
+          <a href="#album">
+            <span class="s-cover" style="--x:98px;--y:151px"><img src="assets/search-source.png" alt=""></span>
+            <span class="s-album-name">Eyes Closed</span>
+          </a>
+        </li>
+        <li class="s-album">
+          <a href="#album">
+            <span class="s-cover" style="--x:180px;--y:151px"><img src="assets/search-source.png" alt=""></span>
+            <span class="s-album-name">Counting ...</span>
+          </a>
+        </li>
+        <li class="s-album">
+          <a href="#album">
+            <span class="s-cover" style="--x:263px;--y:151px"><img src="assets/search-source.png" alt=""></span>
+            <span class="s-album-name">Fly Me To ...</span>
+          </a>
+        </li>
+      </ul>
+
+    <div class="s-artist">
+      <a class="s-artist-link" href="search-result.html?q=%ED%9B%84%EC%A7%80%EC%9D%B4%20%EC%B9%B4%EC%A0%9C">
+        <span class="s-photo" style="--x:16px;--y:256px"><img src="assets/search-source.png" alt=""></span>
+        <div class="s-artist-text">
+          <p class="s-artist-name">후지이 카제</p>
+          <p class="s-artist-sub">월간 시청자 5840만명</p>
+        </div>
+      </a>
+      <button class="icon-btn s-artist-menu" type="button" aria-label="더보기"><img src="assets/s-artist-menu.svg" alt=""></button>
+    </div>
+    <a class="s-hist" href="search-result.html?q=fly%20me%20to%20the%20moon">
+      <img class="s-hist-icon" src="assets/s-history.svg" alt="">
+      <span class="s-hist-text">fly me to the moon</span>
+      <img class="s-hist-arrow" src="assets/s-arrow-up-left.svg" alt="">
+    </a>
+    <a class="s-hist" href="search-result.html?q=counting%20stars">
+      <img class="s-hist-icon" src="assets/s-history.svg" alt="">
+      <span class="s-hist-text">counting stars</span>
+      <img class="s-hist-arrow" src="assets/s-arrow-up-left.svg" alt="">
+    </a>
+    <div class="s-artist">
+      <a class="s-artist-link" href="search-result.html?q=Ed%20Sheeran">
+        <span class="s-photo" style="--x:16px;--y:416px"><img src="assets/search-source.png" alt=""></span>
+        <div class="s-artist-text">
+          <p class="s-artist-name">Ed Sheeran</p>
+          <p class="s-artist-sub">월간 시청자 1.98억명</p>
+        </div>
+      </a>
+      <button class="icon-btn s-artist-menu" type="button" aria-label="더보기"><img src="assets/s-artist-menu.svg" alt=""></button>
+    </div>
+    <a class="s-hist" href="search-result.html?q=beat%20it">
+      <img class="s-hist-icon" src="assets/s-history.svg" alt="">
+      <span class="s-hist-text">beat it</span>
+      <img class="s-hist-arrow" src="assets/s-arrow-up-left.svg" alt="">
+    </a>
+    <a class="s-hist" href="search-result.html?q=liszt%20paganini%20etude%206">
+      <img class="s-hist-icon" src="assets/s-history.svg" alt="">
+      <span class="s-hist-text">liszt paganini etude 6</span>
+      <img class="s-hist-arrow" src="assets/s-arrow-up-left.svg" alt="">
+    </a>
+
+      <ul class="s-cats">
+        <li><a class="s-cat" href="#new"><img src="assets/s-badge-check.svg" alt=""><span>최신 음악</span></a></li>
+        <li><a class="s-cat" href="#chart"><img src="assets/s-trending-up.svg" alt=""><span>차트</span></a></li>
+        <li><a class="s-cat two" href="#genre"><img src="assets/s-smile.svg" alt=""><span>분위기 및<br>장르</span></a></li>
+      </ul>
+    </main>
+
+    <footer class="dock s-dock">
+      <div class="s-mini">
+        <span class="s-mini-art" aria-hidden="true"></span>
+        <p class="s-mini-title">재생 중인 콘텐츠 없음</p>
+        <button class="icon-btn s-cast" type="button" aria-label="전송"><img src="assets/s-cast.svg" alt=""></button>
+        <button class="icon-btn s-play" type="button" aria-label="재생"><img src="assets/s-play.svg" alt=""></button>
+      </div>
+      <nav class="s-tabs" aria-label="하단 탐색">
+        <a class="s-tab" href="index.html"><img src="assets/nav-home.svg" alt=""><span>홈</span></a>
+        <a class="s-tab" href="#samples"><img src="assets/nav-samples.svg" alt=""><span>샘플</span></a>
+        <a class="s-tab" href="search.html" aria-current="page"><img src="assets/nav-search-fill.svg" alt=""><span>검색</span></a>
+        <a class="s-tab" href="library.html"><img src="assets/nav-library.svg" alt=""><span>보관함</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script>
+    document.querySelector('.s-submit').addEventListener('pointerdown', function (e) { e.preventDefault(); });
+  </script>
+</body>
+</html>

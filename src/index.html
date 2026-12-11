@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Music - 빠른 선곡</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <div class="app-bg" aria-hidden="true"></div>
+
+    <main class="home">
+      <header class="app-header">
+        <div class="logo" aria-hidden="true">
+          <img class="logo-bg" src="assets/logo-bg.svg" alt="">
+          <img class="logo-circle" src="assets/logo-circle.svg" alt="">
+          <img class="logo-play" src="assets/logo-play.svg" alt="">
+        </div>
+        <h1 class="brand">Music</h1>
+        <button class="icon-btn bell" type="button" aria-label="알림"><img src="assets/bell.svg" alt=""></button>
+        <button class="avatar" type="button" aria-label="내 프로필">S</button>
+      </header>
+
+      <div class="chips" role="list">
+        <button class="chip" style="--w:68px" type="button" role="listitem">팟캐스트</button>
+        <button class="chip" style="--w:44px" type="button" role="listitem">운동</button>
+        <button class="chip" style="--w:83px" type="button" role="listitem">행복한 기분</button>
+        <button class="chip" style="--w:84px" type="button" role="listitem">에너지 충전</button>
+        <button class="chip" style="--w:70px" type="button" role="listitem">출퇴근</button>
+      </div>
+
+      <section class="quick">
+        <div class="section-head">
+          <h2 class="section-title">빠른 선곡</h2>
+          <button class="play-all" type="button">모두 재생</button>
+        </div>
+
+        <div class="quick-track">
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art" style="--w:639.43%;--h:1563.06%;--l:-28.42%;--t:-341.56%"><img src="assets/album-sheet-songs.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Counting Stars</p>
+                <p class="song-sub">OneRepublic · 57억회 재생</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art" style="--w:639.43%;--h:1563.06%;--l:-28.42%;--t:-469.63%"><img src="assets/album-sheet-songs.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Bad Habits</p>
+                <p class="song-sub">Ed Sheeran · 13억회 재생</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art" style="--w:639.43%;--h:1563.06%;--l:-28.42%;--t:-597.87%"><img src="assets/album-sheet-songs.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Animals</p>
+                <p class="song-sub">Maroon 5 · 23억회 재생</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art" style="--w:639.43%;--h:1563.06%;--l:-28.42%;--t:-725.93%"><img src="assets/album-sheet-songs.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Lose My Mind [From F1® The Movie]</p>
+                <p class="song-sub">Don Toliver · 2.6억회 재생</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-we-dont-talk.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">We Don&#x27;t Talk Anymore</p>
+                <p class="song-sub">Charlie Puth · Nine Track Mind</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-spitfire.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">SPITFIRE MF GHOST VERSION</p>
+                <p class="song-sub">GO2</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-beat-rising-sun.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">BEAT OF THE RISING SUN</p>
+                <p class="song-sub">DAVE RODGERS</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-save-me.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">SAVE ME</p>
+                <p class="song-sub">LESLIE PARRISH</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="library">
+        <a class="section-head link" href="#library">
+          <h2 class="section-title">내 보관함에 있는 음악</h2>
+          <img class="chevron" src="assets/chevron-right.svg" alt="">
+        </a>
+
+        <ul class="cards">
+          <li class="card">
+            <span class="card-art" style="--w:232.26%;--h:567.74%;--l:-121.55%;--t:-267.1%"><img src="assets/playlist-jpop.png" alt=""></span>
+            <span class="avatar owner-avatar" aria-hidden="true">S</span>
+            <p class="card-title">jpop</p>
+            <p class="card-sub">Sketer</p>
+          </li>
+          <li class="card">
+            <span class="card-art" style="--w:232.26%;--h:567.74%;--l:-10.58%;--t:-114.84%"><img src="assets/playlist-kpop.png" alt=""></span>
+            <span class="avatar owner-avatar" aria-hidden="true">S</span>
+            <p class="card-title">kpop</p>
+            <p class="card-sub">Sketer</p>
+          </li>
+          <li class="card">
+            <span class="card-art" style="--w:232.26%;--h:567.74%;--l:-121.55%;--t:-114.13%"><img src="assets/playlist-jpop.png" alt=""></span>
+            <span class="avatar owner-avatar" aria-hidden="true">S</span>
+            <p class="card-title">classic</p>
+            <p class="card-sub">Sketer</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="ytm-sec">
+        <div class="section-head"><h2 class="section-title">최신 음악</h2></div>
+        <ul class="ytm-cards">
+          <li class="ytm-card">
+            <a href="#new-brownhouse">
+              <span class="ytm-art"><img src="assets/ytm/new-brownhouse.png" alt=""></span>
+              <span class="ytm-title">Brownhouse Room 46</span>
+              <span class="ytm-sub">앨범 · BrownHouse</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#new-drip">
+              <span class="ytm-art"><img src="assets/ytm/new-drip.png" alt=""></span>
+              <span class="ytm-title">Drip (iON Ver.)</span>
+              <span class="ytm-sub">싱글 · ATEEZ</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#new-dramaturgy">
+              <span class="ytm-art"><img src="assets/ytm/new-dramaturgy.png" alt=""></span>
+              <span class="ytm-title">ドラマツルギー (Cover)</span>
+              <span class="ytm-sub">싱글 · millsage</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#new-mix">
+              <span class="ytm-art"><img src="assets/ytm/new-mix.png" alt=""></span>
+              <span class="ytm-title">최신음악 믹스</span>
+              <span class="ytm-sub">Novi, PLAVE, Rea Garvey</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#new-legendary">
+              <span class="ytm-art"><img src="assets/ytm/new-legendary.png" alt=""></span>
+              <span class="ytm-title">The LEGENDARY</span>
+              <span class="ytm-sub">EP · Takane Lui</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#new-chemical-spark">
+              <span class="ytm-art"><img src="assets/ytm/new-chemical-spark.png" alt=""></span>
+              <span class="ytm-title">Chemical Spark</span>
+              <span class="ytm-sub">앨범 · Hakui Koyori</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="ytm-sec">
+        <div class="section-head"><h2 class="section-title">노래 믹스</h2></div>
+        <div class="quick-track">
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-spitfire.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">SPITFIRE MF GHOST VERSION</p>
+                <p class="song-sub">GO2</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-beat-it.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Beat It</p>
+                <p class="song-sub">Michael Jackson · Thriller</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-save-me.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">SAVE ME</p>
+                <p class="song-sub">LESLIE PARRISH</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-bad.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">BAD</p>
+                <p class="song-sub">ATEEZ · GOLDEN HOUR : Part.5</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-face-down.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">FACE DOWN MF GHOST VERSION</p>
+                <p class="song-sub">HOTBLADE</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-hana.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">花 - Hana</p>
+                <p class="song-sub">Fujii Kaze · Pre: Prema</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-my-way.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">My Way (2008 Remastered)</p>
+                <p class="song-sub">Frank Sinatra · Nothing But the Best</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-shape-of-you.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Shape of You</p>
+                <p class="song-sub">Ed Sheeran · Shape of You</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-chemical-love.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">CHEMICAL LOVE</p>
+                <p class="song-sub">KEVIN&amp;CHERRY</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-maps.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Maps</p>
+                <p class="song-sub">Maroon 5 · V</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-running-90s.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">RUNNING IN THE 90S</p>
+                <p class="song-sub">MAX COVERI</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/mix-beat-rising-sun.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">BEAT OF THE RISING SUN</p>
+                <p class="song-sub">DAVE RODGERS</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ytm-sec">
+        <div class="section-head"><h2 class="section-title">겨울에 듣기 좋은 음악</h2></div>
+        <ul class="ytm-cards">
+          <li class="ytm-card">
+            <a href="#winter-winter-jpop">
+              <span class="ytm-art"><img src="assets/ytm/winter-winter-jpop.png" alt=""></span>
+              <span class="ytm-title">겨울에 듣기 좋은 J-Pop</span>
+              <span class="ytm-sub">back number, Kohmi Hirose, JO1</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#winter-xmas-kpop">
+              <span class="ytm-art"><img src="assets/ytm/winter-xmas-kpop.png" alt=""></span>
+              <span class="ytm-title">크리스마스 K-Pop</span>
+              <span class="ytm-sub">aespa, 태연, 엑소, 러블리즈</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#winter-mellow-pop">
+              <span class="ytm-art"><img src="assets/ytm/winter-mellow-pop.png" alt=""></span>
+              <span class="ytm-title">감성적인 팝 클래식</span>
+              <span class="ytm-sub">루이스 카빌디, Robbie Williams</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#winter-kpop-ballad">
+              <span class="ytm-art"><img src="assets/ytm/winter-kpop-ballad.png" alt=""></span>
+              <span class="ytm-title">말랑한 케이팝 발라드</span>
+              <span class="ytm-sub">스트레이 키즈, BTS(방탄소년단), 세븐틴</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#winter-korean-winter">
+              <span class="ytm-art"><img src="assets/ytm/winter-korean-winter.png" alt=""></span>
+              <span class="ytm-title">국내 겨울 음악</span>
+              <span class="ytm-sub">김동률, 정승환, NewJeans, 적재</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#winter-cozy-jazz">
+              <span class="ytm-art"><img src="assets/ytm/winter-cozy-jazz.png" alt=""></span>
+              <span class="ytm-title">편안한 분위기의 재즈</span>
+              <span class="ytm-sub">Dexter Gordon, The Jeff Steinberg Jazz</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="ytm-sec">
+        <div class="section-head"><h2 class="section-title">나만을 위한 인기 급상승 곡</h2></div>
+        <div class="quick-track">
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-dirty-diana.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Dirty Diana</p>
+                <p class="song-sub">Michael Jackson · Number Ones</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-love-you.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">L♡VE YoU IN VI♡ARIUM</p>
+                <p class="song-sub">Hakui Koyori · Chemical Spark</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-dangerously.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Dangerously</p>
+                <p class="song-sub">Charlie Puth · Nine Track Mind</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-we-dont-talk.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">We Don&#x27;t Talk Anymore</p>
+                <p class="song-sub">Charlie Puth · Nine Track Mind</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-kiss-n-tell.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">KISS N TELL</p>
+                <p class="song-sub">aespa · KISS N TELL</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-zettai.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">絶対宣言☆マヨフェスト</p>
+                <p class="song-sub">Hakui Koyori · Chemical Spark</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+          <ul class="quick-col">
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-see-you-again.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">See You Again</p>
+                <p class="song-sub">Wiz Khalifa · Nine Track Mind</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-last-christmas.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Last Christmas</p>
+                <p class="song-sub">Wham!</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-jingle-bell.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Jingle Bell Rock</p>
+                <p class="song-sub">Bobby Helms</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+            <li class="song">
+              <span class="art thumb"><img src="assets/ytm/rise-sweet-dreams.png" alt=""></span>
+              <div class="song-text">
+                <p class="song-title">Sweet Dreams (Are Made of This)</p>
+                <p class="song-sub">유리믹스</p>
+              </div>
+              <button class="icon-btn more" type="button" aria-label="더보기"><img src="assets/more.svg" alt=""></button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ytm-sec">
+        <div class="section-head"><h2 class="section-title">나를 위한 추천 재생목록</h2></div>
+        <ul class="ytm-cards">
+          <li class="ytm-card">
+            <a href="#rec-swing">
+              <span class="ytm-art"><img src="assets/ytm/rec-swing.png" alt=""></span>
+              <span class="ytm-title">스윙 재즈 파티</span>
+              <span class="ytm-sub">Sammy Davis Jr., Dean Martin, Frank Sinatra</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#rec-top100">
+              <span class="ytm-art"><img src="assets/ytm/rec-top100.png" alt=""></span>
+              <span class="ytm-title">한국 인기곡 Top100</span>
+              <span class="ytm-sub">차트 · YouTube 차트</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#rec-presenting-ateez">
+              <span class="ytm-art"><img src="assets/ytm/rec-presenting-ateez.png" alt=""></span>
+              <span class="ytm-title">Presenting ATEEZ (에이티즈)</span>
+              <span class="ytm-sub">ATEEZ (에이티즈), 민기</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#rec-presenting-ed">
+              <span class="ytm-art"><img src="assets/ytm/rec-presenting-ed.png" alt=""></span>
+              <span class="ytm-title">Presenting Ed Sheeran</span>
+              <span class="ytm-sub">Ed Sheeran, Justin Bieber</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#rec-feel-good">
+              <span class="ytm-art"><img src="assets/ytm/rec-feel-good.png" alt=""></span>
+              <span class="ytm-title">기분 좋은 팝과 록</span>
+              <span class="ytm-sub">Ed Sheeran, Imagine Dragons, HAIM</span>
+            </a>
+          </li>
+          <li class="ytm-card">
+            <a href="#rec-attack-titan">
+              <span class="ytm-art"><img src="assets/ytm/rec-attack-titan.png" alt=""></span>
+              <span class="ytm-title">Attack on Titan</span>
+              <span class="ytm-sub">Hiroyuki Sawano</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="dock">
+      <div class="mini-player">
+        <span class="mini-art" aria-hidden="true"></span>
+        <p class="mini-title">재생 중인 콘텐츠 없음</p>
+        <button class="icon-btn cast" type="button" aria-label="전송"><img src="assets/cast.svg" alt=""></button>
+        <button class="icon-btn mini-play" type="button" aria-label="재생"><img src="assets/play.svg" alt=""></button>
+      </div>
+      <nav class="s-tabs" aria-label="하단 탐색">
+        <a class="s-tab" href="index.html" aria-current="page"><img src="assets/nav-home-fill.svg" alt=""><span>홈</span></a>
+        <a class="s-tab" href="#samples"><img src="assets/nav-samples.svg" alt=""><span>샘플</span></a>
+        <a class="s-tab" href="search.html"><img src="assets/nav-search.svg" alt=""><span>검색</span></a>
+        <a class="s-tab" href="library.html"><img src="assets/nav-library.svg" alt=""><span>보관함</span></a>
+      </nav>
+    </footer>
+  </div>
+  <script src="song-menu.js"></script>
+</body>
+</html>

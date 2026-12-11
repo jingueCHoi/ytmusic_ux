@@ -1,0 +1,43 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[프로젝트 규칙 - 반드시 따를 것]'; cat \"$CLAUDE_PROJECT_DIR/docs/rules/00-index.md\""
+          },
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/caveman.sh\" start"
+          },
+          {
+            "type": "command",
+            "command": "find \"$CLAUDE_PROJECT_DIR\" \\( -name node_modules -o -name .git \\) -prune -o -name .DS_Store -type f -delete 2>/dev/null; true"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/caveman.sh\" turn"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "find \"$CLAUDE_PROJECT_DIR\" \\( -name node_modules -o -name .git \\) -prune -o -name .DS_Store -type f -delete 2>/dev/null; true"
+          }
+        ]
+      }
+    ]
+  }
+}
