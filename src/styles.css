@@ -98,7 +98,7 @@ a {
 
 .home {
   position: relative;
-  padding-top: max(42px, calc(var(--safe-top) + 6px));
+  padding-top: max(7px, calc(var(--safe-top) + 6px));
   padding-bottom: calc(var(--dock-h) + 7.5px);
 }
 
@@ -129,44 +129,32 @@ a {
   padding: 0 var(--gutter);
 }
 
+/* 로고: 아이콘 26px(기존과 같은 크기)에 맞춰 글자 로고를 같은 비율로 줄임 (Figma 202:56) */
 .logo {
   position: relative;
   flex: none;
-  width: 26px;
+  width: 76.03px;
   height: 26px;
+  margin: 0;
 }
 
 .logo img {
   position: absolute;
+  max-width: none;
 }
 
-.logo-bg {
-  inset: 0;
+.logo-icon {
+  left: 0;
+  top: 0;
   width: 26px;
   height: 26px;
 }
 
-.logo-circle {
-  left: 4.67px;
-  top: 4.33px;
-  width: 16.33px;
-  height: 16.33px;
-}
-
-.logo-play {
-  left: 9.92px;
-  top: 7.84px;
-  width: 8.76px;
-  height: 10.32px;
-}
-
-.brand {
-  margin-left: 2px;
-  color: var(--text);
-  font-size: 23px;
-  font-weight: 700;
-  line-height: 30px;
-  letter-spacing: 0;
+.logo-word {
+  left: 30.11px;
+  top: 4.88px;
+  width: 45.92px;
+  height: 17.25px;
 }
 
 .bell {
@@ -693,7 +681,7 @@ a {
 .lib-header {
   display: flex;
   align-items: flex-start;
-  --lib-top: max(38.33px, calc(var(--safe-top) + 4px));
+  --lib-top: max(3.33px, calc(var(--safe-top) + 4px));
   height: calc(var(--lib-top) + 41.67px);
   padding: var(--lib-top) 16px 0;
 }
@@ -944,7 +932,7 @@ a {
 
 .pd-top {
   position: relative;
-  padding-top: max(44.33px, calc(var(--safe-top) + 6px));
+  padding-top: max(9.33px, calc(var(--safe-top) + 6px));
 }
 
 .pd-toolbar {
@@ -1178,7 +1166,7 @@ a {
 
 /* 검색 (search.html) */
 .s-page {
-  padding-top: max(36px, calc(var(--safe-top) + 6px));
+  padding-top: max(1px, calc(var(--safe-top) + 1px));
   padding-bottom: calc(var(--dock-h) + 36px);
 }
 
@@ -1935,7 +1923,7 @@ a {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  padding: max(46.53px, calc(var(--safe-top) + 6px)) 16px 0;
+  padding: max(11.53px, calc(var(--safe-top) + 6px)) 16px 0;
 }
 
 .pp-back { margin-left: 0.53px; }
