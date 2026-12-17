@@ -98,7 +98,6 @@ a {
 
 .home {
   position: relative;
-  padding-top: max(7px, calc(var(--safe-top) + 6px));
   padding-bottom: calc(var(--dock-h) + 7.5px);
 }
 
@@ -223,7 +222,7 @@ a {
 }
 
 .quick .section-head {
-  margin-top: 29px;
+  margin-top: 15px; /* 상단 영역 아래 여유 14px를 더한 만큼 줄임(29 → 15): 맨 위 화면에서 빠른 선곡 위치는 그대로 */
   height: 28px;
 }
 
@@ -3175,6 +3174,66 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .save-toast,
   .save-toast.is-open {
+    transition: none;
+  }
+}
+
+/* (body에 overflow-x: hidden이 있어 sticky가 동작하지 않아 fixed + 자리 채우는 빈 칸으로 만듦) */
+.home-top-space {
+  width: 100%;
+}
+
+/* 홈 상단(로고 줄 + 분위기 칩): 아래로 스크롤하면 위로 올라가 사라지고, 위로 스크롤하면 다시 내려옴 */
+.home-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 12;
+  max-width: 540px;
+  margin: 0 auto;
+  padding-top: max(7px, calc(var(--safe-top) + 6px));
+  padding-bottom: 14px; /* 칩 아래 여유 */
+  background: transparent;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.home-top.is-scrolled {
+  background: var(--bg);
+}
+
+.home-top.is-hidden {
+  transform: translateY(-100%);
+}
+
+/* 맨 위의 그라데이션 배경: 스크롤이 시작되면 0.3초 동안 서서히 사라지고, 맨 위로 오면 다시 나타남 */
+.app-bg {
+  transition: opacity 0.3s ease;
+}
+
+.app-bg.is-off {
+  opacity: 0;
+}
+
+/* 스크롤 중에 생기는 1px 선(#333): 상단 영역의 아래 가장자리에 붙어 있음. 상단이 올라가 사라지면 맨 위(0px 부근)에 남음 */
+.home-line {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #333;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.home-line.is-on {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-top,
+  .app-bg {
     transition: none;
   }
 }
