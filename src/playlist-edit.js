@@ -380,7 +380,20 @@
   function deleteChecked() {
     var targets = checked();
     if (!targets.length) { setEditing(false); return; } // 선택한 곡이 없으면 편집 종료
+    // 실행취소를 위해 원래 자리(순서)와 이전 편집 시각을 기억
+    var all = playlistRows();
+    var slots = targets.map(function (r) { return { row: r, index: all.indexOf(r) }; })
+      .sort(function (a, b) { return a.index - b.index; });
+    var prevAt = null, prevLast = null;
+    try { prevAt = localStorage.getItem('pl-edited-at:' + PAGE); prevLast = localStorage.getItem(storeKey); } catch (err) { /* 무시 */ }
+    var prevLastEdit = lastEdit;
+    var prevRemoved = removedOriginals.slice();
     targets.forEach(function (r) { r.classList.add('pl-removing'); });
+    // 위의 곡부터 0.1초 간격으로 왼쪽으로 밀려 나감(각 0.5초) → 마지막 곡이 다 나간 뒤 실제로 지움
+    var order = slots.map(function (s) { return s.row; });
+    order.forEach(function (r, i) {
+      setTimeout(function () { r.classList.add('pl-slide-out'); }, i * 100);
+    });
     setTimeout(function () {
       targets.forEach(function (r) {
         // 원래 있던 곡을 지우면 기록해 두어 새로고침해도 다시 나타나지 않게 함
@@ -391,7 +404,43 @@
       saveState();
       touchEdited();
       setEditing(false);
-    }, 500);
+      showDeleteToast();
+    }, (order.length - 1) * 100 + 500);
+
+    // "OO에서 삭제되었습니다. 실행취소": 실행취소하면 지운 곡이 원래 자리로 돌아옴
+    function showDeleteToast() {
+      if (!window.PL_TOAST) return;
+      var titleEl = root.querySelector('.pd-title, .pp-pl-title');
+      var name = titleEl ? titleEl.textContent.trim() : '재생목록';
+      window.PL_TOAST.show({
+        text: name + '에서 삭제되었습니다.',
+        undo: function () {
+          slots.forEach(function (s) { // 앞 순서부터 넣으면 원래 번호가 그대로 맞음
+            var r = s.row;
+            r.classList.remove('pl-removing', 'pl-slide-out');
+            var c = r.querySelector('.pl-check');
+            if (c) c.setAttribute('aria-checked', 'false');
+            var ref = list.children[s.index] || null;
+            r.classList.add('pl-entering');
+            list.insertBefore(r, ref);
+            void r.offsetHeight;
+            r.classList.add('pl-growing');
+            r.classList.remove('pl-entering');
+            setTimeout(function () { r.classList.remove('pl-growing'); }, 500);
+          });
+          removedOriginals = prevRemoved;
+          refreshSummary();
+          saveState();
+          // 되돌렸으니 편집 시각도 삭제 전으로
+          lastEdit = prevLastEdit;
+          try {
+            if (prevAt === null) localStorage.removeItem('pl-edited-at:' + PAGE); else localStorage.setItem('pl-edited-at:' + PAGE, prevAt);
+            if (prevLast === null) localStorage.removeItem(storeKey); else localStorage.setItem(storeKey, prevLast);
+          } catch (err) { /* 무시 */ }
+          renderAgo();
+        }
+      });
+    }
   }
 
   btn.addEventListener('click', function () {
@@ -510,6 +559,27 @@
   }
 
   root.addEventListener('pointerdown', startDrag);
+
+  // 노래 메뉴(song-menu.js)에서 지금 열려 있는 재생목록에 곡을 넣거나 되돌릴 때 씀
+  window.PL_EXTERNAL = {
+    key: PAGE,
+    add: function (song) {
+      if (!list || playlistRows().some(function (r) { return rowId(r) === song.id; })) return false;
+      list.appendChild(buildRow(song));
+      refreshSummary();
+      saveState();
+      touchEdited();
+      return true;
+    },
+    remove: function (id) {
+      var row = playlistRows().filter(function (r) { return rowId(r) === id; })[0];
+      if (!row) return;
+      row.parentNode.removeChild(row);
+      refreshSummary();
+      saveState();
+      touchEdited();
+    }
+  };
 
   // ---------- 시작 ----------
   restoreState();   // 저장된 곡 목록(추가·삭제·순서) 되살리기

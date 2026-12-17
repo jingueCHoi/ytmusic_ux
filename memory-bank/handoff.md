@@ -20,6 +20,7 @@
 - 모바일 앱처럼 설치(PWA): `src/manifest.webmanifest`, `src/sw.js`(네트워크 우선), `src/pwa.js`, `src/assets/pwa/` 아이콘. 노치·홈 바 여백(`--safe-top`, `--safe-bottom`). GitHub Pages 주소: https://jinguechoi.github.io/ytmusic_ux/src/index.html
 - 재생목록 상세 추천(무작위 7곡)·관련 재생목록(무작위 3개): `src/playlist-songs.js`(후보 데이터), `src/playlist-edit.js`. kpop-pli.html에도 추가. 추가·삭제·순서는 localStorage에 저장
 - `src/edm-pli.html` 추가(곡 없음 `0분 0초`). 보관함 EDM 카드는 곡 수에 따라 대표 썸네일이 바뀜(1곡 한 장 / 2~3곡 kpop 모양 / 4곡 이상 pop song 모양): `src/library-pl.js`, `src/playlist-songs.js`의 `PL_THUMBS_FOR`
+- 노래 메뉴 저장 흐름: `src/song-menu.js`(메뉴 → 재생목록 선택 팝업 → 저장 알림 + 실행취소), `src/styles.css`(`pk-`, `save-toast`), `playlist-songs.js`(저장한 곡 `pl-custom-songs`), `playlist-edit.js`(`PL_EXTERNAL`). 곡 길이를 모르는 곡은 3:30으로 저장
 
 ## 진행 중
 없음.

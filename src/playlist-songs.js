@@ -31,6 +31,17 @@ window.PL_SONGS = [
   { id: 'forever-young', title: 'Forever Young', artist: 'Fujii Kaze', sec: 354, thumb: 'assets/search/fj-forever.png' }
 ];
 
+// 노래 메뉴에서 "재생목록에 저장"한, 위 목록에 없던 곡 (브라우저에 저장해 둔 것)
+(function () {
+  try {
+    var saved = JSON.parse(localStorage.getItem('pl-custom-songs') || '[]');
+    saved.forEach(function (s) {
+      var dup = window.PL_SONGS.some(function (x) { return x.id === s.id; });
+      if (!dup) window.PL_SONGS.push(s);
+    });
+  } catch (err) { /* 저장값이 없거나 깨졌으면 무시 */ }
+})();
+
 // 관련 재생목록 후보 (홈 화면에 있는 재생목록들)
 window.PL_RELATED = [
   { title: '최신음악 믹스', thumb: 'assets/ytm/new-mix.png' },

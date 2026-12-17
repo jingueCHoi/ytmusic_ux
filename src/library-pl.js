@@ -15,7 +15,7 @@
     if (!grid) return;
     var items = Array.prototype.slice.call(grid.children).map(function (li, index) {
       var link = li.querySelector('a.pl-link');
-      var page = link ? (link.getAttribute('href') || '').split('/').pop() : '';
+      var page = link ? (link.getAttribute('data-lib-key') || (link.getAttribute('href') || '').split('/').pop()) : '';
       var at = 0;
       try { at = Number(localStorage.getItem('pl-edited-at:' + page)) || 0; } catch (err) { at = 0; }
       return { li: li, at: at, index: index };
